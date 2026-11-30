@@ -1,0 +1,14 @@
+{
+  "name": "Molde silicona redondo duendes",
+  "description": "molde silicona",
+  "price": 7500,
+  "categories": [
+    "Navidad"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/39.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
