@@ -2,14 +2,15 @@
   "name": "molde arco rallado",
   "description": "molde arco rallado",
   "price": 11000,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes",
+    "Insumos Yeso"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-arco-rallado-1.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "category": "Mas moldes"
 }
