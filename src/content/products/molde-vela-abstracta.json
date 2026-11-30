@@ -2,14 +2,15 @@
   "name": "molde vela abstracta",
   "description": "molde vela abstracta",
   "price": 10500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad",
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-vela-abstracta-1.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "category": "Navidad"
 }
