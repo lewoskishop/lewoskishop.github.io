@@ -2,14 +2,14 @@
   "name": "Molde silicona reno",
   "description": "Molde silicona reno",
   "price": 7500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-silicona-reno-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "inStock": false,
+  "category": "Navidad"
 }
