@@ -2,14 +2,14 @@
   "name": "molde angel liso",
   "description": "molde angel liso",
   "price": 8000,
-  "category": "Navidad",
+  "categories": [
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-angel-liso-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "inStock": false,
+  "category": "Navidad"
 }
