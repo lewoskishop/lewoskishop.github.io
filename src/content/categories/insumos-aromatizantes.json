@@ -2,5 +2,5 @@
   "name": "Insumos Aromatizantes",
   "slug": "insumos-aromatizantes",
   "order": 5,
-  "showInNav": true
+  "showInNav": false
 }
