@@ -2,14 +2,14 @@
   "name": "Molde silicona bombón estrellas",
   "description": "Molde silicona bombón estrellas",
   "price": 4500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-silicona-bombon-estrellas-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "inStock": false,
+  "category": "Navidad"
 }
