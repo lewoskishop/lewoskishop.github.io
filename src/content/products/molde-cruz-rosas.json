@@ -2,14 +2,15 @@
   "name": "molde cruz rosas",
   "description": "molde cruz rosas",
   "price": 10500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad",
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-cruz-rosas-1.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "category": "Navidad"
 }
