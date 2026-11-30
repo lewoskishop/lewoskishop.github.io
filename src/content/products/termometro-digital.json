@@ -2,15 +2,11 @@
   "name": "Termómetro digital",
   "description": "Termómetro digital",
   "price": 8000,
-  "category": "Herramientas",
   "brand": "LewoskiShop",
   "images": [
     "/images/products/termometro-digital-1.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "tags": [],
-  "categories": [
-    "Herramientas"
-  ]
+  "category": "Herramientas"
 }

@@ -2,14 +2,11 @@
   "name": "pincel chato",
   "description": "pincel chato",
   "price": 200,
-  "category": "Herramientas",
   "brand": "LewoskiShop",
   "images": [
     "/images/products/pincel-chato-1.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "categories": [
-    "Herramientas"
-  ]
+  "category": "Herramientas"
 }
