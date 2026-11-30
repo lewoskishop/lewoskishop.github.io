@@ -6,7 +6,14 @@ import { slugify } from '../lib/catalog';
 const products = await getCollection('products');
 const catEntries = await getCollection('categories');
 const hidden = new Set(catEntries.filter((c) => c.data.showInNav === false).map((c) => slugify(c.data.name)));
-const categories = buildTaxonomy(products.map(toTaxable), 'category').filter((c) => !hidden.has(c.slug));
+const fromProducts = buildTaxonomy(products.map(toTaxable), 'category').filter((c) => !hidden.has(c.slug));
+const bySlug = new Map(fromProducts.map((c) => [c.slug, c]));
+for (const c of catEntries) {
+  if (c.data.showInNav === false) continue;
+  const slug = slugify(c.data.name);
+  if (!bySlug.has(slug)) bySlug.set(slug, { name: c.data.name, slug, count: 0 });
+}
+const categories = [...bySlug.values()].sort((a, b) => a.name.localeCompare(b.name, 'es'));
 ---
 
 <section class="container-page py-10">
