@@ -2,14 +2,14 @@
   "name": "molde x 5 unidades",
   "description": "molde x 5 unidades",
   "price": 12500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-x-5-unidades-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "inStock": false,
+  "category": "Navidad"
 }
