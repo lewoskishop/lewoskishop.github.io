@@ -1,0 +1,14 @@
+{
+  "name": "cuenco de algarrobo",
+  "description": "cuendo de algarrobo 8cm diámetro",
+  "price": 3000,
+  "categories": [
+    "Envases"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/32.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
