@@ -1,0 +1,14 @@
+{
+  "name": "Barra de Glicerina ADONAY",
+  "description": "GLICERINA ADONAY ámbar 1KG",
+  "price": 14000,
+  "categories": [
+    "Insumos Jabones"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/731.jpg"
+  ],
+  "featured": false,
+  "inStock": false
+}
