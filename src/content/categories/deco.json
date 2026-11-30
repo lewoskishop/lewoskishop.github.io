@@ -2,5 +2,5 @@
   "name": "Deco",
   "slug": "deco",
   "order": 9,
-  "showInNav": true
+  "showInNav": false
 }
