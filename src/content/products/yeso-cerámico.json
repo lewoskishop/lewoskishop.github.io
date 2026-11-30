@@ -2,14 +2,15 @@
   "name": "YESO Cerámico",
   "description": "Yeso cerámico 4kg.",
   "price": 10000,
-  "category": "Molde Yeso, Resina, Concreto",
+  "categories": [
+    "Molde Yeso, Resina, Concreto",
+    "Insumos Yeso"
+  ],
   "brand": "Lewoski",
   "images": [
     "/images/uploads/139.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "categories": [
-    "Molde Yeso, Resina, Concreto"
-  ]
+  "category": "Molde Yeso, Resina, Concreto"
 }
