@@ -2,14 +2,14 @@
   "name": "Molde silicona angelito",
   "description": "Molde silicona angelito",
   "price": 8500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-silicona-angelito-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "inStock": false,
+  "category": "Navidad"
 }
