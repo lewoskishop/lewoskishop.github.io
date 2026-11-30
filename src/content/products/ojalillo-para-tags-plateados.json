@@ -2,6 +2,10 @@
   "name": "Ojalillo para tags plateados",
   "description": "Ojalillos plateados",
   "price": 1500,
+  "categories": [
+    "Herramientas",
+    "Insumos Difusores y Home Spray"
+  ],
   "brand": "Lewoskishop",
   "images": [
     "/images/uploads/1001341487.jpg"
