@@ -2,6 +2,11 @@
   "name": "pincel chato",
   "description": "pincel chato",
   "price": 200,
+  "categories": [
+    "Herramientas",
+    "Brillos y demás",
+    "Insumos Yeso"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/pincel-chato-1.jpg"
