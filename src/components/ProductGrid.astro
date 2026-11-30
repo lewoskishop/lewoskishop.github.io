@@ -16,7 +16,9 @@ const products = (await getCollection('products')).sort((a, b) =>
 );
 
 /* Las categorías salen del catálogo. */
-const usedCategories = buildTaxonomy(products.map(toTaxable), 'category');
+const catEntries = await getCollection('categories');
+const hidden = new Set(catEntries.filter((c) => c.data.showInNav === false).map((c) => slugifyCategory(c.data.name)));
+const usedCategories = buildTaxonomy(products.map(toTaxable), 'category').filter((c) => !hidden.has(c.slug));
 ---
 
 <section class="container-page py-8">

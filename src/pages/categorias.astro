@@ -2,9 +2,12 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { buildTaxonomy, toTaxable } from '../lib/taxonomy';
+import { slugify } from '../lib/catalog';
 
 const products = await getCollection('products');
-const categories = buildTaxonomy(products.map(toTaxable), 'category');
+const catEntries = await getCollection('categories');
+const hidden = new Set(catEntries.filter((c) => c.data.showInNav === false).map((c) => slugify(c.data.name)));
+const categories = buildTaxonomy(products.map(toTaxable), 'category').filter((c) => !hidden.has(c.slug));
 const resumen = categories.map((c) => c.name).join(', ');
 ---
 
