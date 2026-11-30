@@ -1,0 +1,15 @@
+{
+  "name": "molde estrellas x12",
+  "description": "Molde de silicona estrellas",
+  "price": 8000,
+  "categories": [
+    "Mas moldes",
+    "Navidad"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/730.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
