@@ -2,14 +2,15 @@
   "name": "molde vela acanalada",
   "description": "molde vela acanalada",
   "price": 12500,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes",
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-vela-acanalada-1.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "category": "Mas moldes"
 }
