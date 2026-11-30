@@ -2,14 +2,14 @@
   "name": "molde navideño",
   "description": "molde navideño",
   "price": 6500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-navideno-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "inStock": false,
+  "category": "Navidad"
 }
