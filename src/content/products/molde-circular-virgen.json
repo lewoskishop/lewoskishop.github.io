@@ -2,15 +2,14 @@
   "name": "molde circular Virgen",
   "description": "molde circular Virgen",
   "price": 9500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-circular-virgen-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "tags": [],
-  "categories": [
-    "Navidad"
-  ]
+  "inStock": false,
+  "category": "Navidad"
 }
