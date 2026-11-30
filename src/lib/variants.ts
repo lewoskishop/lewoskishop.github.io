@@ -37,6 +37,13 @@ export interface ResolvedVariant {
 
 const DEFAULT_STOCK = 25;
 
+/** ¿El producto tiene stock disponible (considerando variantes)? */
+export function isProductInStock(product: VariantProduct): boolean {
+  if (hasVariants(product)) return product.variants!.some((v) => v.stock > 0);
+  const stock = product.stock ?? (product.inStock === false ? 0 : DEFAULT_STOCK);
+  return stock > 0;
+}
+
 /** ¿El producto tiene variantes de peso/presentación? */
 export function hasVariants(product: VariantProduct): boolean {
   return Array.isArray(product.variants) && product.variants.length > 0;

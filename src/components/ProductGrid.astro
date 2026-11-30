@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import ProductCard from './ProductCard.astro';
 import { normalize, slugifyCategory } from '../lib/catalog';
 import { buildTaxonomy, toTaxable } from '../lib/taxonomy';
+import { isProductInStock } from '../lib/variants';
 
 interface Props {
   title?: string;
@@ -11,9 +12,12 @@ interface Props {
 
 const { title = 'Productos', subtitle } = Astro.props;
 
-const products = (await getCollection('products')).sort((a, b) =>
-  a.data.name.localeCompare(b.data.name, 'es'),
-);
+const products = (await getCollection('products')).sort((a, b) => {
+  const sa = isProductInStock({ id: a.id, ...a.data } as any) ? 0 : 1;
+  const sb = isProductInStock({ id: b.id, ...b.data } as any) ? 0 : 1;
+  if (sa !== sb) return sa - sb;
+  return a.data.name.localeCompare(b.data.name, 'es');
+});
 
 /* Las categorías salen del catálogo. */
 const catEntries = await getCollection('categories');

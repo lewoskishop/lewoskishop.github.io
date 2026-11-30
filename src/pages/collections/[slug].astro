@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { collectionEntries } from '../../lib/products';
 import { COLLECTIONS } from '../../lib/nav';
+import { isProductInStock } from '../../lib/variants';
 
 export async function getStaticPaths() {
   const products = await getCollection('products');
@@ -12,9 +13,12 @@ export async function getStaticPaths() {
     props: {
       title: collection.title,
       text: collection.text,
-      products: collectionEntries(products, collection.slug).sort((a, b) =>
-        a.data.name.localeCompare(b.data.name, 'es'),
-      ),
+      products: collectionEntries(products, collection.slug).sort((a, b) => {
+        const sa = isProductInStock({ id: a.id, ...a.data } as any) ? 0 : 1;
+        const sb = isProductInStock({ id: b.id, ...b.data } as any) ? 0 : 1;
+        if (sa !== sb) return sa - sb;
+        return a.data.name.localeCompare(b.data.name, 'es');
+      }),
     },
   }));
 }

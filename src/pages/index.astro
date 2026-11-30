@@ -14,17 +14,26 @@ import WeeklyOffers from '../components/WeeklyOffers.astro';
 import Faq from '../components/Faq.astro';
 import { STORE } from '../config';
 import { discountPercent } from '../lib/pricing';
+import { isProductInStock } from '../lib/variants';
+
+const stockFirst = <T extends { id: string; data: any }>(arr: T[]) =>
+  [...arr].sort((a, b) => {
+    const sa = isProductInStock({ id: a.id, ...a.data }) ? 0 : 1;
+    const sb = isProductInStock({ id: b.id, ...b.data }) ? 0 : 1;
+    return sa - sb;
+  });
 
 const products = await getCollection('products');
 const spotlightCategory = 'Moldes';
-const spotlight = products.filter((p) => p.data.category === spotlightCategory).slice(0, 5);
-const bestsellers = products.filter((p) => p.data.tags.includes('top-ventas')).slice(0, 8);
-const weekly = products
-  .map((p) => ({ p, off: discountPercent(p.data.price, p.data.compareAtPrice) }))
-  .filter((x) => x.off >= 15)
-  .sort((a, b) => b.off - a.off)
-  .slice(0, 5)
-  .map((x) => x.p);
+const spotlight = stockFirst(products.filter((p) => p.data.category === spotlightCategory)).slice(0, 5);
+const bestsellers = stockFirst(products.filter((p) => p.data.tags.includes('top-ventas'))).slice(0, 8);
+const weekly = stockFirst(
+  products
+    .map((p) => ({ p, off: discountPercent(p.data.price, p.data.compareAtPrice) }))
+    .filter((x) => x.off >= 15)
+    .sort((a, b) => b.off - a.off)
+    .map((x) => x.p),
+).slice(0, 5);
 ---
 
 <BaseLayout title={STORE.name}>
