@@ -1,0 +1,14 @@
+{
+  "name": "Alcohol de cereal 1lt",
+  "description": "Alcohol especialmente para preparación de difusores, Home spray, Brumas, Body Splash.",
+  "price": 12000,
+  "categories": [
+    "Insumos Difusores y Home Spray"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/595.jpg"
+  ],
+  "featured": false,
+  "inStock": false
+}
