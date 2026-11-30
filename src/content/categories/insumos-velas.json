@@ -2,5 +2,5 @@
   "name": "Insumos Velas",
   "slug": "insumos-velas",
   "order": 2,
-  "showInNav": false
+  "showInNav": true
 }
