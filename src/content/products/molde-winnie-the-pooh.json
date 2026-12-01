@@ -2,14 +2,14 @@
   "name": "molde Winnie the Pooh",
   "description": "molde Winnie the Pooh",
   "price": 7000,
-  "category": "Moldes Animales",
+  "categories": [
+    "Moldes Animales"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-winnie-the-pooh-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Moldes Animales"
-  ]
+  "inStock": false,
+  "category": "Moldes Animales"
 }
