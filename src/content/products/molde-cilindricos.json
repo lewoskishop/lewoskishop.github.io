@@ -1,15 +1,16 @@
 {
-  "name": "molde cilindricos",
-  "description": "molde cilindricos",
+  "name": "moldes cilindricos",
+  "description": "Moldes silicona x5. Ideal corona de Adviento",
   "price": 12500,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes",
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-cilindricos-1.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "category": "Mas moldes"
 }
