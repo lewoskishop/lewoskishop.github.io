@@ -1,5 +1,5 @@
 {
-  "name": "Osito pequeño",
+  "name": "Osito Teddy",
   "description": "Osito Teddy",
   "price": 6500,
   "categories": [
@@ -10,6 +10,6 @@
     "/images/products/osito-pequeno-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
+  "inStock": false,
   "category": "Moldes Animales"
 }
