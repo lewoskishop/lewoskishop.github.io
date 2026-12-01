@@ -2,14 +2,14 @@
   "name": "molde mini bubble x 6",
   "description": "molde mini bubble x 6",
   "price": 10500,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-mini-bubble-x-6-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "inStock": false,
+  "category": "Mas moldes"
 }
