@@ -2,14 +2,14 @@
   "name": "MOLDE DE SILICONA FRAMBUESAS",
   "description": "MOLDE DE SILICONA FRAMBUESAS",
   "price": 5000,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-de-silicona-frambuesas-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "inStock": false,
+  "category": "Mas moldes"
 }
