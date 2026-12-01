@@ -1,0 +1,16 @@
+{
+  "name": "Mica Plateada",
+  "description": "Mica plateada ideal para decoración jabones y velas",
+  "price": 2500,
+  "categories": [
+    "Brillos y demás",
+    "Insumos Jabones",
+    "Insumos Velas"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/734.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
