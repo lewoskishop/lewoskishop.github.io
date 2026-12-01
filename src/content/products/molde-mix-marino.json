@@ -2,14 +2,14 @@
   "name": "molde mix marino",
   "description": "molde mix marino",
   "price": 6500,
-  "category": "Moldes Animales",
+  "categories": [
+    "Moldes Animales"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-mix-marino-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Moldes Animales"
-  ]
+  "inStock": false,
+  "category": "Moldes Animales"
 }
