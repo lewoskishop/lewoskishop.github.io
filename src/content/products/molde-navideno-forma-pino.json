@@ -2,14 +2,14 @@
   "name": "molde navideño forma pino",
   "description": "molde navideño forma pino",
   "price": 6500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-navideno-forma-pino-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "inStock": false,
+  "category": "Navidad"
 }
