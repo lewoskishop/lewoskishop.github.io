@@ -1,0 +1,15 @@
+{
+  "name": "Ojalillos X50 unidades",
+  "description": "Ojalillos X50 unidades",
+  "price": 2500,
+  "categories": [
+    "Insumos Velas",
+    "Herramientas"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/21.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
