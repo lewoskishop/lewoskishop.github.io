@@ -2,14 +2,14 @@
   "name": "molde jarrón trenzado",
   "description": "molde jarrón trenzado",
   "price": 12500,
-  "category": "Molde Yeso, Resina, Concreto",
+  "categories": [
+    "Molde Yeso, Resina, Concreto"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-jarron-trenzado-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Molde Yeso, Resina, Concreto"
-  ]
+  "inStock": false,
+  "category": "Molde Yeso, Resina, Concreto"
 }
