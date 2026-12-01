@@ -2,14 +2,14 @@
   "name": "Molde grande dinosaurio",
   "description": "Medidas en la imagen",
   "price": 8500,
-  "category": "Moldes Animales",
+  "categories": [
+    "Moldes Animales"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-grande-dinosaurio-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Moldes Animales"
-  ]
+  "inStock": false,
+  "category": "Moldes Animales"
 }
