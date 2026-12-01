@@ -1,0 +1,14 @@
+{
+  "name": "Molde Mix duendes y esferas",
+  "description": "molde de silicona",
+  "price": 6500,
+  "categories": [
+    "Navidad"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/3.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
