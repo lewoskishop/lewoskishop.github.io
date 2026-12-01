@@ -2,14 +2,14 @@
   "name": "molde casitas navideñas",
   "description": "molde casitas navideñas",
   "price": 7500,
-  "category": "Navidad",
+  "categories": [
+    "Navidad"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-casitas-navidenas-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Navidad"
-  ]
+  "inStock": false,
+  "category": "Navidad"
 }
