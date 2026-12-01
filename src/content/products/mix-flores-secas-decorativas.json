@@ -1,0 +1,16 @@
+{
+  "name": "Mix flores secas decorativas",
+  "description": "Flores secas decorativas",
+  "price": 6500,
+  "categories": [
+    "Brillos y demás",
+    "Insumos Jabones",
+    "Insumos Velas"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/735.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
