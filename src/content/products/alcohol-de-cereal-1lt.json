@@ -1,7 +1,7 @@
 {
   "name": "Alcohol de cereal 1lt",
   "description": "Alcohol especialmente para preparación de difusores, Home spray, Brumas, Body Splash.",
-  "price": 12000,
+  "price": 7000,
   "categories": [
     "Insumos Difusores y Home Spray"
   ],
@@ -10,5 +10,5 @@
     "/images/uploads/595.jpg"
   ],
   "featured": false,
-  "inStock": false
+  "inStock": true
 }
