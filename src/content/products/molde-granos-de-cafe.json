@@ -2,14 +2,15 @@
   "name": "molde granos de cafe",
   "description": "molde granos de cafe",
   "price": 5000,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes",
+    "Insumos Jabones"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-granos-de-cafe-1.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "category": "Mas moldes"
 }
