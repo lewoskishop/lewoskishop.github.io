@@ -2,14 +2,14 @@
   "name": "molde elefante petit",
   "description": "molde elefante petit",
   "price": 5500,
-  "category": "Moldes Animales",
+  "categories": [
+    "Moldes Animales"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-elefante-petit-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Moldes Animales"
-  ]
+  "inStock": false,
+  "category": "Moldes Animales"
 }
