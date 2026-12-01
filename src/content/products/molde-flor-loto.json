@@ -2,14 +2,14 @@
   "name": "Molde flor loto",
   "description": "Molde flor loto",
   "price": 7500,
-  "category": "Moldes Flores",
+  "categories": [
+    "Moldes Flores"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-flor-loto-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Moldes Flores"
-  ]
+  "inStock": false,
+  "category": "Moldes Flores"
 }
