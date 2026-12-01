@@ -2,14 +2,15 @@
   "name": "molde reforzado flores",
   "description": "molde reforzado flores",
   "price": 9500,
-  "category": "Moldes Flores",
+  "categories": [
+    "Moldes Flores",
+    "Insumos Jabones"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-reforzado-flores-1.jpg"
   ],
   "featured": false,
   "inStock": true,
-  "categories": [
-    "Moldes Flores"
-  ]
+  "category": "Moldes Flores"
 }
