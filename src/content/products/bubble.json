@@ -1,5 +1,5 @@
 {
-  "name": "Molde mini Bubble x 6",
+  "name": "Molde  Bubble doble",
   "description": "Bubble",
   "price": 10500,
   "categories": [
@@ -10,6 +10,6 @@
     "/images/uploads/709.jpg"
   ],
   "featured": false,
-  "inStock": true,
+  "inStock": false,
   "category": "Mas moldes"
 }
