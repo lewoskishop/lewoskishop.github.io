@@ -3,13 +3,14 @@
   "description": "molde formitas BABY",
   "price": 6500,
   "categories": [
-    "Mas moldes"
+    "Mas moldes",
+    "Insumos Jabones"
   ],
   "brand": "LewoskiShop",
   "images": [
     "/images/uploads/251.jpg"
   ],
   "featured": false,
-  "inStock": false,
+  "inStock": true,
   "category": "Mas moldes"
 }
