@@ -3,13 +3,14 @@
   "description": "aguja enhebra pabilo",
   "price": 3000,
   "categories": [
-    "Insumos Velas"
+    "Insumos Velas",
+    "Herramientas"
   ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/aguja-enhebra-pabilo-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
+  "inStock": false,
   "category": "Insumos Velas"
 }
