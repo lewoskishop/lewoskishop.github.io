@@ -130,9 +130,18 @@ export function initCart(): void {
 
   function showToast(message: string): void {
     const toast = document.createElement('div');
-    toast.textContent = message;
+    toast.innerHTML = `
+      <div class="flex flex-col items-center gap-2 text-center">
+        <span class="grid h-12 w-12 place-items-center rounded-full bg-green-500 text-white shadow">
+          <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5"></path>
+          </svg>
+        </span>
+        <span class="text-sm font-semibold text-white">${esc(message)}</span>
+      </div>
+    `;
     toast.className =
-      'fixed bottom-24 left-1/2 z-[60] -translate-x-1/2 rounded-full bg-foreground px-5 py-3 text-sm font-semibold text-white shadow-lg transition-opacity duration-300 lg:bottom-6';
+      'fixed bottom-24 left-1/2 z-[60] -translate-x-1/2 rounded-2xl bg-foreground px-6 py-4 shadow-lg transition-opacity duration-300 lg:bottom-6';
     document.body.appendChild(toast);
     requestAnimationFrame(() => (toast.style.opacity = '1'));
     setTimeout(() => {
