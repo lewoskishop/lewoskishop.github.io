@@ -2,14 +2,14 @@
   "name": "molde gajos mandarina",
   "description": "molde gajos mandarina",
   "price": 5500,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-gajos-mandarina-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "inStock": false,
+  "category": "Mas moldes"
 }
