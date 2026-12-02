@@ -2,9 +2,11 @@ import { STORE, DISCOUNT_CODES } from '../config';
 
 /** Ítem mínimo para calcular totales (compatible con CartItem). */
 export interface PricedItem {
+  id?: string;
   name?: string;
   price: number;
   qty: number;
+  variantLabel?: string;
 }
 
 export interface Totals {
@@ -40,10 +42,15 @@ export function computeTotals(items: PricedItem[], code?: string | null): Totals
 }
 
 /** Arma el mensaje de WhatsApp con el pedido completo. */
-export function buildOrderMessage(items: PricedItem[], totals: Totals): string {
-  const lines = items.map(
-    (item, i) => `${i + 1}. ${item.name ?? 'Producto'} x${item.qty} — ${format(item.price * item.qty)}`,
-  );
+export function buildOrderMessage(items: PricedItem[], totals: Totals, baseUrl = 'https://lewoskishop.com.ar'): string {
+  const lines = items.map((item, i) => {
+    const name = item.name ?? 'Producto';
+    const variant = item.variantLabel ? ` (${item.variantLabel})` : '';
+    const baseId = item.id ? item.id.split('::')[0] : '';
+    const link = baseId ? `${baseUrl.replace(/\/$/, '')}/productos/${baseId}` : '';
+    const detail = `${i + 1}. ${name}${variant} x${item.qty} — ${format(item.price * item.qty)}`;
+    return link ? `${detail}\n   ${link}` : detail;
+  });
   const model = [
     STORE.whatsappGreeting.replace('{store}', STORE.name),
     '',

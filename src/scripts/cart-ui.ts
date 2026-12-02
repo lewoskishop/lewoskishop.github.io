@@ -77,7 +77,7 @@ export function initCart(): void {
     if (discountInput) discountInput.value = code ?? '';
 
     if (checkoutEl) {
-      const message = buildOrderMessage(items, totals);
+      const message = buildOrderMessage(items, totals, window.location.origin);
       checkoutEl.href = `https://wa.me/${STORE.whatsappPhone}?text=${encodeURIComponent(message)}`;
     }
 
