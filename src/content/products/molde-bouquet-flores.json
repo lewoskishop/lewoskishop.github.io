@@ -2,14 +2,14 @@
   "name": "Molde Bouquet flores",
   "description": "Molde Bouquet flores",
   "price": 7500,
-  "category": "Moldes Flores",
+  "categories": [
+    "Moldes Flores"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-bouquet-flores-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Moldes Flores"
-  ]
+  "inStock": false,
+  "category": "Moldes Flores"
 }
