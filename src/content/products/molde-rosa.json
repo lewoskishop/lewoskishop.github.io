@@ -1,0 +1,15 @@
+{
+  "name": "Molde Rosa",
+  "description": "molde de silicona Rosa 5,5 cm aprox.",
+  "price": 7000,
+  "categories": [
+    "Mas moldes",
+    "Moldes Flores"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/672.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
