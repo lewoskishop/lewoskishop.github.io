@@ -10,6 +10,6 @@
     "/images/products/brillos-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
+  "inStock": false,
   "category": "Deco"
 }
