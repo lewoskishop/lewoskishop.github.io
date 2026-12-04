@@ -1,0 +1,15 @@
+{
+  "name": "Molde Corazón de Pétalos",
+  "description": "molde de silicona",
+  "price": 9500,
+  "categories": [
+    "Mas moldes",
+    "Moldes Flores"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/747.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
