@@ -1,0 +1,14 @@
+{
+  "name": "Molde Silicona para helado",
+  "description": "3 helados",
+  "price": 7000,
+  "categories": [
+    "Mas moldes"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/744.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
