@@ -1,0 +1,14 @@
+{
+  "name": "Molde Globo 3d",
+  "description": "molde de silicona Globo 3d",
+  "price": 4500,
+  "categories": [
+    "Mas moldes"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/207.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
