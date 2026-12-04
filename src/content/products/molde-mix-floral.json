@@ -2,14 +2,14 @@
   "name": "molde mix floral",
   "description": "molde mix floral",
   "price": 4500,
-  "category": "Moldes Flores",
+  "categories": [
+    "Moldes Flores"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-mix-floral-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Moldes Flores"
-  ]
+  "inStock": false,
+  "category": "Moldes Flores"
 }
