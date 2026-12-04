@@ -83,19 +83,20 @@ const usedCategories = buildTaxonomy(products.map(toTaxable), 'category').filter
     const state = { category: '', q: '' };
 
     const params = new URLSearchParams(location.search);
-    if (params.get('cat')) state.category = slugifyCategory(params.get('cat') ?? '');
+    if (params.get('cat')) state.category = (params.get('cat') ?? '').split(',').map((c) => slugifyCategory(c)).filter(Boolean).join(',');
     if (params.get('q')) state.q = params.get('q') ?? '';
 
     function sync(): void {
-      if (categorySelect) categorySelect.value = state.category;
+      if (categorySelect) categorySelect.value = state.category.includes(',') ? '' : state.category;
     }
 
     function apply(): void {
       const q = normalize(state.q);
+      const selectedCats = state.category ? state.category.split(',').filter(Boolean) : [];
       let visible = 0;
       items.forEach((item) => {
         const cats = (item.dataset.categories || item.dataset.category || '').split(',').filter(Boolean);
-        const okCategory = !state.category || cats.some((c) => matchesCategory(c, state.category));
+        const okCategory = selectedCats.length === 0 || selectedCats.some((sc) => cats.some((c) => matchesCategory(c, sc)));
         const okQuery = !q || (item.dataset.text ?? '').includes(q);
         const show = okCategory && okQuery;
         item.classList.toggle('hidden', !show);
