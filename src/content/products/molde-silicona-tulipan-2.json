@@ -1,0 +1,15 @@
+{
+  "name": "Molde silicona Tulipan 2",
+  "description": "molde de silicona tilipan modelo2",
+  "price": 7000,
+  "categories": [
+    "Moldes Flores",
+    "Mas moldes"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/745.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
