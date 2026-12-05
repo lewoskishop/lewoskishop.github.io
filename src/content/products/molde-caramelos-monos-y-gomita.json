@@ -2,14 +2,14 @@
   "name": "molde caramelos, moños y gomita",
   "description": "molde caramelos, moños y gomita",
   "price": 5500,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-caramelos-monos-y-gomita-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "inStock": false,
+  "category": "Mas moldes"
 }
