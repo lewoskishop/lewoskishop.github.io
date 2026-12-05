@@ -2,14 +2,14 @@
   "name": "molde bombón",
   "description": "molde bombón",
   "price": 4500,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-bombon-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "inStock": false,
+  "category": "Mas moldes"
 }
