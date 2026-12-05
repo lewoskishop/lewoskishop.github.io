@@ -1,0 +1,15 @@
+{
+  "name": "Molde Huellas de perro y huesos",
+  "description": "molde de silicona",
+  "price": 7000,
+  "categories": [
+    "Moldes Animales",
+    "Mas moldes"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/750.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
