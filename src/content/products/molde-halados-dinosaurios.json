@@ -1,0 +1,15 @@
+{
+  "name": "Molde Halados Dinosaurios",
+  "description": "Molde varios forma dinosaurio. Apto comestible",
+  "price": 12500,
+  "categories": [
+    "Mas moldes",
+    "Moldes Animales"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/756.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
