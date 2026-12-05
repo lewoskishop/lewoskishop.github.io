@@ -2,14 +2,14 @@
   "name": "Molde bombón cuadrado",
   "description": "Molde bombón cuadrado",
   "price": 4500,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-bombon-cuadrado-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "inStock": false,
+  "category": "Mas moldes"
 }
