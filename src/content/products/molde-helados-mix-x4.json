@@ -1,0 +1,14 @@
+{
+  "name": "Molde Helados Mix x4",
+  "description": "molde forma helados x4",
+  "price": 12500,
+  "categories": [
+    "Mas moldes"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/755.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
