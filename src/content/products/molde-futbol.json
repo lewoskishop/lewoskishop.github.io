@@ -1,0 +1,14 @@
+{
+  "name": "Molde Futbol",
+  "description": "molde de silicona mix futbol",
+  "price": 8000,
+  "categories": [
+    "Mas moldes"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/751.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
