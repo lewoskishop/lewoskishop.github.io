@@ -1,0 +1,15 @@
+{
+  "name": "Molde Marino x6",
+  "description": "molde de silicona modelo marino",
+  "price": 8000,
+  "categories": [
+    "Moldes Animales",
+    "Mas moldes"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/749.jpg"
+  ],
+  "featured": false,
+  "inStock": true
+}
