@@ -2,14 +2,14 @@
   "name": "molde Muffin  x6",
   "description": "molde Muffin  x6",
   "price": 9000,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-muffin-x6-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "inStock": false,
+  "category": "Mas moldes"
 }
