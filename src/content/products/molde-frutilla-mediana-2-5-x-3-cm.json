@@ -2,14 +2,14 @@
   "name": "molde frutilla mediana 2,5 x 3 cm",
   "description": "molde frutilla mediana 2,5 x 3 cm",
   "price": 8500,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-frutilla-mediana-2-5-x-3-cm-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "inStock": false,
+  "category": "Mas moldes"
 }
