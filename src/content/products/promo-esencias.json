@@ -1,0 +1,19 @@
+{
+  "name": "PROMO ESENCIAS",
+  "description": "5 ESENCIAS de 30ml cada una, distintas a elección según stock.",
+  "price": 32000,
+  "categories": [
+    "Esencias",
+    "Navidad",
+    "Insumos Velas",
+    "Insumos Jabones",
+    "Insumos Aromatizantes",
+    "Brillos y demás"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/b68799b8-b6b6-406d-944d-b492ccdda9c4.png"
+  ],
+  "featured": false,
+  "inStock": true
+}
