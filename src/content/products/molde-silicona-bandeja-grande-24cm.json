@@ -2,14 +2,14 @@
   "name": "Molde silicona bandeja grande 24cm",
   "description": "Molde silicona bandeja grande 24cm",
   "price": 13000,
-  "category": "Molde Yeso, Resina, Concreto",
+  "categories": [
+    "Molde Yeso, Resina, Concreto"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-silicona-bandeja-grande-24cm-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Molde Yeso, Resina, Concreto"
-  ]
+  "inStock": false,
+  "category": "Molde Yeso, Resina, Concreto"
 }
