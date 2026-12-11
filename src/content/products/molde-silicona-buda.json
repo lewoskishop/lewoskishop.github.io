@@ -2,14 +2,14 @@
   "name": "Molde silicona buda",
   "description": "Molde silicona buda",
   "price": 6500,
-  "category": "Mas moldes",
+  "categories": [
+    "Mas moldes"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/molde-silicona-buda-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Mas moldes"
-  ]
+  "inStock": false,
+  "category": "Mas moldes"
 }
