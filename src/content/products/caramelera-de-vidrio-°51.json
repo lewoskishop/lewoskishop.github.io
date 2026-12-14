@@ -1,0 +1,17 @@
+{
+  "name": "Caramelera de Vidrio °51",
+  "description": "caramelera de vidrio con tapa. Modelo 51",
+  "price": 3500,
+  "categories": [
+    "Envases",
+    "Insumos Difusores y Home Spray",
+    "PROMOS"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/02583ced-c85d-44fc-9b8f-1896fe0c794b.png"
+  ],
+  "featured": false,
+  "inStock": true,
+  "badge": "PROMO"
+}
