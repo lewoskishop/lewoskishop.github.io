@@ -1,0 +1,16 @@
+{
+  "name": "Caramelera de Vidrio °49",
+  "description": "caramelera de vidrio con tapa, Modelo 49.",
+  "price": 3500,
+  "categories": [
+    "Envases",
+    "PROMOS"
+  ],
+  "brand": "lewoskishopo",
+  "images": [
+    "/images/uploads/6d5dd862-13db-42f1-a794-f24bdaaeb210.png"
+  ],
+  "featured": false,
+  "inStock": true,
+  "badge": "PROMO"
+}
