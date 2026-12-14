@@ -1,0 +1,17 @@
+{
+  "name": "Caramelera de Vidrio °53",
+  "description": "caramelera de vidrio con tapa, modelo 53.",
+  "price": 3500,
+  "categories": [
+    "Envases",
+    "Insumos Difusores y Home Spray",
+    "PROMOS"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/85c3c8a0-5884-40c6-84b1-d1f3e055ce04.png"
+  ],
+  "featured": false,
+  "inStock": true,
+  "badge": "PROMO"
+}
