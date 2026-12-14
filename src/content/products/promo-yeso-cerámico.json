@@ -1,0 +1,16 @@
+{
+  "name": "Promo Yeso Cerámico",
+  "description": "8kg de yeso cerámico.",
+  "price": 16000,
+  "categories": [
+    "Insumos Yeso",
+    "Molde Yeso, Resina, Concreto"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/c929dc87-78e4-4cf6-8cca-a13fdd5d6ccb.png"
+  ],
+  "featured": false,
+  "inStock": true,
+  "badge": "PROMO"
+}
