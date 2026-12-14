@@ -1,0 +1,15 @@
+{
+  "name": "Latas metalicas Promo",
+  "description": "latas metalicas con tapa, varios colores",
+  "price": 1500,
+  "categories": [
+    "Envases"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/e6712e16-e933-4f58-972d-6f7db5762d2d.png"
+  ],
+  "featured": false,
+  "inStock": true,
+  "badge": "PROMO"
+}
