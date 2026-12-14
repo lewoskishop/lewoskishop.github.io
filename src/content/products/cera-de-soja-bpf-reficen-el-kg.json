@@ -2,14 +2,14 @@
   "name": "Cera de soja BPF REFICEN el kg",
   "description": "Cera de soja BPF REFICEN el kg",
   "price": 12000,
-  "category": "Insumos Velas",
+  "categories": [
+    "Insumos Velas"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/cera-de-soja-bpf-reficen-el-kg-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Insumos Velas"
-  ]
+  "inStock": false,
+  "category": "Insumos Velas"
 }
