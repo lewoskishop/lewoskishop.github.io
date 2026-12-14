@@ -1,0 +1,15 @@
+{
+  "name": "Promo Jabón de Glicerina",
+  "description": "3kg. opcional blanco o ámbar",
+  "price": 40000,
+  "categories": [
+    "Insumos Jabones"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/09e39294-b6f3-43d1-b653-1a4fe0bb65be.png"
+  ],
+  "featured": false,
+  "inStock": true,
+  "badge": "PROMO"
+}
