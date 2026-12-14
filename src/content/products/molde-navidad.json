@@ -10,6 +10,6 @@
     "/images/products/molde-navidad-1.jpg"
   ],
   "featured": false,
-  "inStock": false,
+  "inStock": true,
   "category": "Navidad"
 }
