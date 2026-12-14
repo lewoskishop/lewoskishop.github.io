@@ -1,0 +1,16 @@
+{
+  "name": "Horno de Cerámica",
+  "description": "honillo de cerámica. Precio Promocional",
+  "price": 5000,
+  "categories": [
+    "Insumos Difusores y Home Spray",
+    "Insumos Velas"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/18a39742-bcdd-47cb-ae66-d9e105942328.png"
+  ],
+  "featured": false,
+  "inStock": true,
+  "badge": "PROMO"
+}
