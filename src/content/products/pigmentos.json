@@ -2,14 +2,14 @@
   "name": "PIGMENTOS",
   "description": "PIGMENTOS",
   "price": 3500,
-  "category": "Insumos Velas",
+  "categories": [
+    "Insumos Velas"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/pigmentos-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Insumos Velas"
-  ]
+  "inStock": false,
+  "category": "Insumos Velas"
 }
