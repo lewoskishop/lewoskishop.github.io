@@ -1,0 +1,16 @@
+{
+  "name": "Cera de Soja BPF x2kg",
+  "description": "Cera bajo punto de fusión, Promo 2kg.",
+  "price": 22000,
+  "categories": [
+    "Insumos Velas",
+    "PROMOS"
+  ],
+  "brand": "lewoskishop",
+  "images": [
+    "/images/uploads/promo2k cerabpf.png"
+  ],
+  "featured": false,
+  "inStock": false,
+  "badge": "PROMO"
+}
