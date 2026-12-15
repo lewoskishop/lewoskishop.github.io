@@ -10,6 +10,6 @@
     "/images/products/cera-de-soja-bpf-reficen-el-kg-1.jpg"
   ],
   "featured": false,
-  "inStock": false,
+  "inStock": true,
   "category": "Insumos Velas"
 }
