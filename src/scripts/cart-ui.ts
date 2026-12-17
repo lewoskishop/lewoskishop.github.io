@@ -293,7 +293,9 @@ export function initCart(): void {
         totals,
         window.location.origin,
       );
-      window.location.href = `https://wa.me/${STORE.whatsappPhone}?text=${encodeURIComponent(message)}`;
+      const whatsappUrl = `https://wa.me/${STORE.whatsappPhone}?text=${encodeURIComponent(message)}`;
+      // Abrir en nueva pestaña para no cancelar el fetch al salir de la página
+      window.open(whatsappUrl, '_blank');
     });
   }
 }
