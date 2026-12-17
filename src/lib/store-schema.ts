@@ -39,6 +39,10 @@ export const storeSchema = z.object({
   facebook: z.string().default(''),
   /** Nota de envío que aparece en el carrito. */
   shippingNote: z.string(),
+  /** Endpoint del servidor propio para recibir pedidos (ej: https://.../pedido). Vacío = se omite. */
+  metricsEndpoint: z.string().url().optional().default(''),
+  /** Token secreto para validar que las peticiones al servidor vienen del sitio. Vacío = sin validación. */
+  metricsToken: z.string().optional().default(''),
   /** Códigos de descuento válidos. */
   discountCodes: z
     .array(

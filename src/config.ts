@@ -24,6 +24,8 @@ export const STORE = {
   email: rest.email ?? '',
   instagram: rest.instagram ?? '',
   facebook: rest.facebook ?? '',
+  metricsEndpoint: rest.metricsEndpoint ?? '',
+  metricsToken: rest.metricsToken ?? '',
 } satisfies Omit<StoreSettings, 'discountCodes'>;
 
 /** Códigos de descuento válidos (código en mayúsculas → tasa, ej: 0.1 = 10%). */

@@ -10,5 +10,7 @@
   "locale": "es-AR",
   "email": "hola@lewoskishop.com.ar",
   "instagram": "lewoskishop",
-  "shippingNote": "Coordinamos el envío por WhatsApp. Hacemos envíos a todo el país y retiro en Mendoza."
+  "shippingNote": "Coordinamos el envío por WhatsApp. Hacemos envíos a todo el país y retiro en Mendoza.",
+  "metricsEndpoint": "https://lewoskiclientes.solvio.ar/pedido",
+  "metricsToken": "25451cbd40e6559ecd7703e878141423070485ead5f515b2"
 }

@@ -1,6 +1,11 @@
 import { STORE } from '../config';
 import * as cart from '../lib/cart';
-import { computeTotals, buildOrderMessage, codeDiscountRate } from '../lib/pricing';
+import {
+  computeTotals,
+  buildOrderMessage,
+  codeDiscountRate,
+} from '../lib/pricing';
+import type { Totals } from '../lib/pricing';
 import { formatPrice } from '../lib/format';
 
 function esc(value: string): string {
@@ -150,6 +155,50 @@ export function initCart(): void {
     }, 2000);
   }
 
+  const METRICS_ENDPOINT = STORE.metricsEndpoint;
+  const METRICS_TOKEN = STORE.metricsToken;
+
+  async function sendOrderToServer(
+    items: cart.CartItem[],
+    totals: Totals,
+  ): Promise<void> {
+    if (!METRICS_ENDPOINT) return;
+
+    const payload = {
+      store: STORE.name,
+      timestamp: new Date().toISOString(),
+      items: items.map((i) => ({
+        id: i.id,
+        name: i.name,
+        price: i.price,
+        qty: i.qty,
+        variantLabel: i.variantLabel,
+      })),
+      totals,
+      source: 'web',
+      url: window.location.href,
+    };
+
+    const headers: Record<string, string> = { 'Content-Type': 'application/json' };
+    if (METRICS_TOKEN) {
+      headers['Authorization'] = `Bearer ${METRICS_TOKEN}`;
+    }
+
+    try {
+      const res = await fetch(METRICS_ENDPOINT, {
+        method: 'POST',
+        headers,
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+    } catch (err) {
+      console.error('Error enviando pedido al servidor de métricas:', err);
+      // No bloqueamos el checkout por esto
+    }
+  }
+
   document.querySelectorAll('[data-cart-open]').forEach((el) =>
     el.addEventListener('click', openDrawer),
   );
@@ -228,4 +277,23 @@ export function initCart(): void {
 
   cart.onChange(render);
   cart.refresh();
+
+  // Checkout: enviar al servidor propio primero, luego abrir WhatsApp
+  if (checkoutEl && METRICS_ENDPOINT) {
+    checkoutEl.addEventListener('click', async (e) => {
+      e.preventDefault();
+      const items = cart.getItems();
+      const code = cart.getDiscountCode();
+      const totals = computeTotals(items, code);
+
+      await sendOrderToServer(items, totals);
+
+      const message = buildOrderMessage(
+        items,
+        totals,
+        window.location.origin,
+      );
+      window.location.href = `https://wa.me/${STORE.whatsappPhone}?text=${encodeURIComponent(message)}`;
+    });
+  }
 }
