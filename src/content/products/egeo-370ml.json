@@ -2,14 +2,14 @@
   "name": "Egeo 370ml",
   "description": "Egeo 370ml",
   "price": 3000,
-  "category": "Envases",
+  "categories": [
+    "Envases"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/egeo-370ml-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Envases"
-  ]
+  "inStock": false,
+  "category": "Envases"
 }
