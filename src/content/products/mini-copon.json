@@ -2,14 +2,14 @@
   "name": "mini copon",
   "description": "mini copon",
   "price": 3500,
-  "category": "Envases",
+  "categories": [
+    "Envases"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/mini-copon-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Envases"
-  ]
+  "inStock": false,
+  "category": "Envases"
 }
