@@ -2,14 +2,14 @@
   "name": "latas con diseños",
   "description": "latas con diseños",
   "price": 2000,
-  "category": "Envases",
+  "categories": [
+    "Envases"
+  ],
   "brand": "LewoskiShop",
   "images": [
     "/images/products/latas-con-disenos-1.jpg"
   ],
   "featured": false,
-  "inStock": true,
-  "categories": [
-    "Envases"
-  ]
+  "inStock": false,
+  "category": "Envases"
 }
